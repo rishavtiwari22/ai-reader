@@ -1,0 +1,19 @@
+{
+  "name": "ai-reader-server",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "start": "node --env-file-if-exists=.env src/index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.11.1",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}

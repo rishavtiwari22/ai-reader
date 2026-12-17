@@ -1,0 +1,11 @@
+{
+  "name": "Lumen — AI Screen & Book Reader",
+  "short_name": "Lumen",
+  "description": "Snap a page and get an AI explanation instantly.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
