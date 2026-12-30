@@ -45,6 +45,12 @@ Vite prints a `Network:` URL such as `https://192.168.1.20:5173`. Open it on a p
 
 ---
 
+## Android app
+
+[`mobile/`](mobile/README.md) is a native Android version. It needs no server: it calls Gemini straight from the phone with each user's own key.
+
+---
+
 ## Project structure
 
 ```
