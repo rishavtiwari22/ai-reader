@@ -28,9 +28,17 @@ Needs a Mac with Android Studio (for the Android SDK and Java).
 npm run build:apk
 ```
 
-The result is `dist/lumen-<version>.apk`. The first build creates a signing key in `~/.lumen-signing`.
-Back it up and never commit it: without it, installed apps can't be updated. Raise `version` and
-`android.versionCode` in `app.json` for each release.
+The result is `dist/lumen-<version>.apk`, signed with the key in `~/.lumen-signing`. Keep a private
+backup of that folder and never commit it. The build stops if the key is missing or a different one.
+
+## Release an update
+
+1. In `app.json`, raise `version` (e.g. `1.0.1`) and add 1 to `android.versionCode`.
+2. Run `npm run build:apk`.
+3. Upload the APK to a new GitHub Release.
+
+People open the new APK and tap **Update**. Their API key and sessions stay. They should not uninstall
+the old app first: that deletes both.
 
 ## Settings (`.env`, see `.env.example`)
 
